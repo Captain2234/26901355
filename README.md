@@ -3,13 +3,13 @@
 
 A collection of three Machine Learning experiments covering Dimensionality Reduction, Classification, and Clustering using Python and Scikit-learn.
 
-## 📌 Project Overview
+📌 Project Overview
 
- Level     Dataset                Algorithm                   ML Task 
- Easy    Mall_Customers.csv         PCA                       Dimensionality Reduction 
- Medium   data.csv                K-Nearest Neighbors (KNN)   Binary Classification 
- Hard     glass.csv               K-Means                      Clustering 
-
+| Level | Dataset | Algorithm | ML Task |
+|---|---|---|---|
+| Easy | Mall_Customers.csv | PCA | Dimensionality Reduction |
+| Medium | data.csv | K-Nearest Neighbors (KNN) | Binary Classification |
+| Hard | glass.csv | K-Means | Clustering |
 
  📂 Repository Structure
 
@@ -196,7 +196,7 @@ Target Column: Type (used only for external evaluation).
 
 Clone the repository:
 bash
-git clone https://github.com/your-username/Machine-Learning-Experiments.git
+git clone https://github.com/Captain2234/26901355.git
 cd Machine-Learning-Experiments
 
 Install dependencies:
